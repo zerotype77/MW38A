@@ -473,7 +473,7 @@ keymap {
 
 
         // 5번 레이어   MO 5
-        number_layer {
+        symbol_layer {
             display-name = "SYMBOL";
             bindings = <
 // ╭───────────────────┬───────────────────┬───────────────────┬───────────────────┬───────────────────╮   ╭───────────────────┬───────────────────┬───────────────────┬───────────────────┬───────────────────╮
@@ -489,47 +489,47 @@ keymap {
 };
 
 
-        // 6번 레이어 / 예비2     MO 7
+        // 6번 레이어 / 예비2     MO 6
         extra3 {
             status = "reserved";
         };
 
-        // 7번 레이어 / 예비2     MO 8
+        // 7번 레이어 / 예비2     MO 7
         extra4 {
             status = "reserved";
         };
 
-        // 8번 레이어 / 예비2     MO 9
+        // 8번 레이어 / 예비2     MO 8
         extra5 {
             status = "reserved";
         };
 
-        // 9번 레이어 / 예비2     MO 10
+        // 9번 레이어 / 예비2     MO 9
         extra6 {
             status = "reserved";
         };
 
-        // 10번 레이어 / 예비2     MO 11
+        // 10번 레이어 / 예비2     MO 10
         extra7 {
             status = "reserved";
         };
 
-        // 11번 레이어 / 예비2     MO 12
+        // 11번 레이어 / 예비2     MO 11
         extra8 {
             status = "reserved";
         };
 
-        // 12번 레이어 / 예비2     MO 13
+        // 12번 레이어 / 예비2     MO 12
         extra9 {
             status = "reserved";
         };
 
-        // 13번 레이어 / 예비2     MO 14
+        // 13번 레이어 / 예비2     MO 13
         extra10 {
             status = "reserved";
         };
 
-        // 14번 레이어 / 예비2     MO 15
+        // 14번 레이어 / 예비2     MO 14
         extra11 {
             status = "reserved";
         };
