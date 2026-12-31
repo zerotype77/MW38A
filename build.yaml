@@ -1,0 +1,9 @@
+# 이 build.yaml 파일은 MW38A 키보드 펌웨어의 일부임
+---
+ include:
+   - board: nice_nano_v2
+     shield: mw38a nice_view_adapter nice_view
+     snippet: studio-rpc-usb-uart
+     cmake-args: -DCONFIG_ZMK_STUDIO=y
+
+
