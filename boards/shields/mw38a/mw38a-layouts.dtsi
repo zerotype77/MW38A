@@ -1,0 +1,60 @@
+// 이 .dtsi 파일은 MW38A 키보드 펌웨어의 일부임
+
+// 여기에 사용하지 않는 피지컬 키를 포함하더라도 에러는 발생하지 않는다.
+// ZMK studio 등에서 열었을 때, unknown으로 표시될 뿐이다.
+
+
+#include <physical_layouts.dtsi>
+
+/ {
+    default_layout: default_layout {
+        compatible = "zmk,physical-layout";
+        display-name = "Default Layout";
+        transform = <&default_transform>;
+        kscan = <&kscan>;
+
+        // Edit this to define the positions and sizes of the keys, or remove it
+        // if your keyboard will not support ZMK Studio.
+        // https://zmk.dev/docs/development/hardware-integration/physical-layouts#optional-keys-property
+        keys  //                     w   h    x    y     rot    rx    ry
+            = <&key_physical_attrs 100 100    0  121    1200   600   496>
+            , <&key_physical_attrs 100 100  100   96    1200   600   496>
+            , <&key_physical_attrs 100 100  200   96    1200   600   496>
+            , <&key_physical_attrs 100 100  300   96    1200   600   496>
+            , <&key_physical_attrs 100 100  400   96    1200   600   496>
+            , <&key_physical_attrs 100 100  800  117 (-1200)   600   496>
+            , <&key_physical_attrs 100 100  900  117 (-1200)   600   496>
+            , <&key_physical_attrs 100 100 1000  117 (-1200)   600   496>
+            , <&key_physical_attrs 100 100 1100  117 (-1200)   600   496>
+            , <&key_physical_attrs 100 100 1200  142 (-1200)   600   496>
+            , <&key_physical_attrs 100 100    0  221    1200   600   496>
+            , <&key_physical_attrs 100 100  100  196    1200   600   496>
+            , <&key_physical_attrs 100 100  200  196    1200   600   496>
+            , <&key_physical_attrs 100 100  300  196    1200   600   496>
+            , <&key_physical_attrs 100 100  400  196    1200   600   496>
+            , <&key_physical_attrs 100 100  800  217 (-1200)   600   496>
+            , <&key_physical_attrs 100 100  900  217 (-1200)   600   496>
+            , <&key_physical_attrs 100 100 1000  217 (-1200)   600   496>
+            , <&key_physical_attrs 100 100 1100  217 (-1200)   600   496>
+            , <&key_physical_attrs 100 100 1200  242 (-1200)   600   496>
+            , <&key_physical_attrs 100 100    0  321    1200   600   496>
+            , <&key_physical_attrs 100 100  100  296    1200   600   496>
+            , <&key_physical_attrs 100 100  200  296    1200   600   496>
+            , <&key_physical_attrs 100 100  300  296    1200   600   496>
+            , <&key_physical_attrs 100 100  400  296    1200   600   496>
+            , <&key_physical_attrs 100 100  800  317 (-1200)   600   496>
+            , <&key_physical_attrs 100 100  900  317 (-1200)   600   496>
+            , <&key_physical_attrs 100 100 1000  317 (-1200)   600   496>
+            , <&key_physical_attrs 100 100 1100  317 (-1200)   600   496>
+            , <&key_physical_attrs 100 100 1200  342 (-1200)   600   496>
+            , <&key_physical_attrs 125 100  182  334 (-1300)   307   434>
+            , <&key_physical_attrs 100 100  300  396    1200   600   496>
+            , <&key_physical_attrs 125 100  404  354    3700   404   454>
+            , <&key_physical_attrs 100 100  504  430    8000   504   530>
+            , <&key_physical_attrs 100 100  698  429 (-8000)   798   529>
+            , <&key_physical_attrs 125 100  773  354 (-3700)   898   454>
+            , <&key_physical_attrs 100 100  900  417 (-1200)   600   496>
+            , <&key_physical_attrs 125 100  996  333    1300   996   433>
+            ;
+        };
+};
