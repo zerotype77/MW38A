@@ -1,7 +1,7 @@
 // 이 .overlay 파일은 MW38A 키보드 펌웨어의 일부임
 
 #include <dt-bindings/zmk/matrix_transform.h>
-#include "mw60a-layouts.dtsi"
+#include "mw38a-layouts.dtsi"
 #include <dt-bindings/zmk/outputs.h>
 #include <dt-bindings/interrupt-controller/arm-gic.h>
 #include <dt-bindings/pinctrl/nrf-pinctrl.h>  
