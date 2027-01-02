@@ -489,9 +489,9 @@ keymap {
             display-name = "SYMBOL";
             bindings = <
 // ╭───────────────────┬───────────────────┬───────────────────┬───────────────────┬───────────────────╮   ╭───────────────────┬───────────────────┬───────────────────┬───────────────────┬───────────────────╮
-	&kp PRINTSCREEN		&kp SCROLLLOCK     	&kp KP_NUMLOCK	&kp C_BRIGHTNESS_DEC	&kp C_BRIGHTNESS_INC	&kp C_VOL_DN		&kp C_VOL_UP		&trans      		AS(MINUS) 			AS(EQUAL)
+	&kp PRINTSCREEN		&kp SCROLLLOCK     	&kp KP_NUMLOCK	&kp C_BRIGHTNESS_DEC	&kp C_BRIGHTNESS_INC	&kp C_VOL_DN		&kp C_VOL_UP		&kp LS(N8)      	&kp LS(N9) 			&kp LS(N0)
 // ├───────────────────┬───────────────────┬───────────────────┬───────────────────┬───────────────────┤   ├───────────────────┬───────────────────┬───────────────────┬───────────────────┬───────────────────┤
-	&trans         		&trans          	&trans				&trans      		&trans	        		&trans				&trans  			&trans  			AS(GRAVE)			AS(SQT)
+	&trans         		&trans          	&trans				&trans      		&trans	        		&trans				AS(MINUS) 			AS(EQUAL)  			AS(GRAVE)			AS(SQT)
 // ├───────────────────┬───────────────────┬───────────────────┬───────────────────┬───────────────────┤   ├───────────────────┬───────────────────┬───────────────────┬───────────────────┬───────────────────┤
 	&trans         		&trans          	&trans				&trans      		&trans	        		&trans				&trans				AS(LEFT_BRACKET) 	AS(RIGHT_BRACKET)	AS(BACKSLASH)
 // ╰───────────────────┬───────────────────┬───────────────────┬───────────────────┬─────────────────────┬─────────────────────┬───────────────────┬───────────────────┬───────────────────┬───────────────────╯
